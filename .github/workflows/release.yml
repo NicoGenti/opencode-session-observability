@@ -85,7 +85,7 @@ jobs:
       matrix:
         node-version: ['22', '24']
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: actions/setup-node@v7
@@ -134,7 +134,7 @@ jobs:
       sha256: ${{ steps.pack.outputs.sha256 }}
     steps:
       # fetch-depth: 0 so `git rev-parse --verify refs/tags/...` can see the tag.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: actions/setup-node@v7
@@ -266,7 +266,7 @@ jobs:
     steps:
       # The repository is needed only for scripts/consumer-smoke.mjs and the DB
       # fixtures it builds; the package under test always comes from the artifact.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node-version }}
