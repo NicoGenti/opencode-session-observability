@@ -65,7 +65,7 @@
     "audit:prod": "npm audit --omit=dev --audit-level=high"
   },
   "devDependencies": {
-    "@hookform/resolvers": "7.0.8",
+    "@hookform/resolvers": "7.0.9",
     "@opencode/client": "2.3.2",
     "@opencode/plugin": "2.3.2",
     "@opencode/theme": "2.3.2",
